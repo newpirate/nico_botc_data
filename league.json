@@ -474,6 +474,11 @@
       "mvp": "p_mt1bezq63a52",
       "seats": [
         {
+          "p": "p_mx1gaww67af8",
+          "side": "good",
+          "i": 0
+        },
+        {
           "p": "p_mt1bezq63a52",
           "side": "evil",
           "i": 1
@@ -502,11 +507,6 @@
           "p": "p_mt1bbctf6890",
           "side": "good",
           "i": 7
-        },
-        {
-          "p": "p_mx2hplkad065",
-          "side": "evil",
-          "i": 8
         },
         {
           "p": "p_mvy0kxja98c6",
