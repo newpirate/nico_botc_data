@@ -440,12 +440,6 @@
       "active": true
     },
     {
-      "id": "p_mx1gaww67af8",
-      "name": "Xiao Fei",
-      "nameEn": "",
-      "active": true
-    },
-    {
       "id": "p_mx1gb26l07a8",
       "name": "Cy",
       "nameEn": "",
@@ -534,7 +528,7 @@
       "mvp": "p_mt1bezq63a52",
       "seats": [
         {
-          "p": "p_mx1gaww67af8",
+          "p": "p_mx2hplkad065",
           "side": "good",
           "i": 0
         },
