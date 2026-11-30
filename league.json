@@ -466,6 +466,56 @@
   ],
   "games": [
     {
+      "id": "1795951463414462",
+      "league": "league_3",
+      "ended": "2026-11-29T19:24:23.414462",
+      "title": "",
+      "winner": "evil",
+      "mvp": "p_mt1bezq63a52",
+      "seats": [
+        {
+          "p": "p_mt1bezq63a52",
+          "side": "evil",
+          "i": 1
+        },
+        {
+          "p": "p_mt1baikn95bd",
+          "side": "good",
+          "i": 2
+        },
+        {
+          "p": "p_mx1gaqhb7132",
+          "side": "good",
+          "i": 3
+        },
+        {
+          "p": "p_mwi1n7gna26b",
+          "side": "good",
+          "i": 4
+        },
+        {
+          "p": "p_mt1bcw4ncf00",
+          "side": "good",
+          "i": 5
+        },
+        {
+          "p": "p_mt1bbctf6890",
+          "side": "good",
+          "i": 7
+        },
+        {
+          "p": "p_mx2hplkad065",
+          "side": "evil",
+          "i": 8
+        },
+        {
+          "p": "p_mvy0kxja98c6",
+          "side": "good",
+          "i": 10
+        }
+      ]
+    },
+    {
       "id": "1795361825038974",
       "league": "league_3",
       "ended": "2026-11-22T23:37:05.038974",
