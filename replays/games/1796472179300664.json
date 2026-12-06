@@ -549,8 +549,8 @@
                 "char": "win",
                 "drunk": false,
                 "ghost": false,
-                "name": "p_mxbaas1e7303",
-                "pid": null,
+                "name": "Win",
+                "pid": "p_mxbaas1e7303",
                 "poison": false,
                 "rem": [
                     {
