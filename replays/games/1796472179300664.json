@@ -1,1 +1,2749 @@
-{"id":"1796472179300664","ended":"2026-12-05T20:02:59.300664","started":"2026-12-05T18:19:36.963757","edition":"ramsay","name":"蓝谢街区","nameEn":"Ramsay Street","seats":14,"days":5,"winner":"good","title":"","league":"league_3","mvpSeat":5,"mvpNote":"","state":{"edition":"ramsay","isNight":true,"dayCount":5,"lang":"zh","started":false,"players":[{"name":"玩家 1","char":"nodashii","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3","s":""},{"l":"9","s":""},{"l":"13","s":""},{"l":"6","s":""}]},{"name":"玩家 2","char":"towncrier","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"evil","pid":null,"rem":[{"l":"提线木偶","s":""},{"l":"3，5，8有","s":""},{"l":"5,13有","s":""},{"l":"1，10，13有","s":""},{"l":"6有","s":""}]},{"name":"Kenny","char":"monk","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bb0qb7b5d","rem":[{"l":"中毒","s":"nodashii"},{"l":"13","s":""}]},{"name":"玩家 4","char":"chef","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"2","s":""},{"l":"死亡","s":"gossip"}]},{"name":"普然","char":"empath","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bbctf6890","rem":[{"l":"1","s":""},{"l":"1","s":""}]},{"name":"玩家 6","char":"gossip","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"我是造谣者","s":""},{"l":"1，13，14是邪恶","s":""},{"l":"恶魔在1，14","s":""}]},{"name":"邓超","char":"poisoner","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":"p_mwi1n7gna26b","rem":[{"l":"5","s":""}]},{"name":"玩家 8","char":"grandmother","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3 僧侣","s":""}]},{"name":"玩家 9","char":"chambermaid","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"7,8 2","s":""},{"l":"5，10 1","s":""}]},{"name":"玩家 10","char":"barber","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 11","char":"tealady","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"死亡","s":"gossip"}]},{"name":"玩家 12","char":"vortox","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"good","pid":null,"rem":[{"l":"疯子","s":""},{"l":"3","s":""},{"l":"9","s":""},{"l":"13","s":""},{"l":"6","s":""}]},{"name":"George","char":"ravenkeeper","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"中毒","s":"nodashii"},{"l":"1女裁缝","s":""}]},{"name":"Liang","char":"godfather","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]}],"custom":["你选过谁？","选择1名玩家","选择2名玩家","pick your host","你不是","外来者","你的宿敌有提名","恶魔","爪牙","镇民","死亡玩家里有1邪恶","in play"],"history":[{"d":5,"n":true,"t":"🏁 游戏结束 · 善良阵营胜利"},{"d":4,"n":false,"t":"⚖️ 玩家 1 · 诺-达鲺 被处决"},{"d":4,"n":false,"t":"🗳️ 玩家1 提名 玩家12\n投票（3 票 / 需 2）：1、7、10\n→ 玩家12 不会被处决"},{"d":4,"n":false,"t":"🗳️ 玩家2 提名 玩家1\n投票（7 票 / 需 2）：2、3、4、5、6、10、12\n→ 玩家1 即将被处决"},{"d":4,"n":false,"t":"💀 玩家 6 · 造谣者 死亡"},{"d":4,"n":true,"t":"疯子 疯子 选择 6号玩家"},{"d":4,"n":true,"t":"⚖️ Liang · 教父 被处决"},{"d":4,"n":true,"t":"🗳️ 玩家6 提名 玩家14\n投票（6 票 / 需 3）：1、2、6、10、13、14\n→ 玩家14 即将被处决"},{"d":4,"n":true,"t":"💀 玩家 11 · 茶艺师 死亡"},{"d":4,"n":true,"t":"💀 George · 守鸦人 死亡"},{"d":4,"n":true,"t":"女裁缝 女裁缝"},{"d":4,"n":true,"t":"疯子 疯子 选择 13号玩家"},{"d":3,"n":false,"t":"🗳️ 玩家10 提名 玩家12\n投票（5 票 / 需 4）：1、2、10、13、14\n→ 玩家12 即将被处决"},{"d":3,"n":false,"t":"🗳️ 玩家1 提名 玩家10\n投票（4 票 / 需 4）：1、11、12、14\n→ 玩家10 即将被处决"},{"d":3,"n":false,"t":"🗳️ 玩家13 提名 玩家13\n投票（2 票 / 需 4）：2、14\n→ 玩家13 不会被处决"},{"d":3,"n":true,"t":"💀 玩家 9 · 侍女 死亡"},{"d":3,"n":true,"t":"疯子 疯子 选择 9号玩家"},{"d":2,"n":false,"t":"⚖️ 普然 · 共情者 被处决"},{"d":2,"n":false,"t":"🗳️ 玩家13 提名 玩家5\n投票（8 票 / 需 5）：1、2、5、6、9、12、13、14\n→ 玩家5 即将被处决"},{"d":2,"n":false,"t":"🗳️ 玩家5 提名 玩家12\n投票（1 票 / 需 5）：5\n→ 玩家12 不会被处决"},{"d":2,"n":true,"t":"🧪 普然 · 共情者 解除中毒"},{"d":2,"n":true,"t":"💀 玩家 4 · 厨师 死亡"},{"d":2,"n":true,"t":"💀 玩家 8 · 祖母 死亡"},{"d":2,"n":true,"t":"💀 Kenny · 僧侣 死亡"},{"d":2,"n":true,"t":"疯子 疯子 选择 3号玩家"},{"d":1,"n":false,"t":"⚖️ 邓超 · 投毒者 被处决"},{"d":1,"n":false,"t":"🗳️ 玩家3 提名 玩家3\n投票（1 票 / 需 7）：2\n→ 玩家3 不会被处决"},{"d":1,"n":false,"t":"🗳️ 玩家5 提名 玩家13\n投票（2 票 / 需 7）：1、5\n→ 玩家13 不会被处决"},{"d":1,"n":false,"t":"🗳️ 玩家8 提名 玩家7\n投票（9 票 / 需 7）：2、3、4、6、7、8、9、10、12\n→ 玩家7 即将被处决"},{"d":1,"n":false,"t":"这些角色不在场, 食人族, 陌客, 魔术师."},{"d":1,"n":true,"t":"僧侣 僧侣"},{"d":1,"n":true,"t":"理发师 理发师 疯子 疯子 在场"},{"d":1,"n":true,"t":"🧪 普然 · 共情者 中毒"},{"d":1,"n":true,"t":"提线木偶 提线木偶"},{"d":1,"n":true,"t":"这些角色不在场, 食人族, 陌客, 魔术师."},{"d":1,"n":true,"t":"这些角色不在场, 女裁缝, 调查员, 陌客."},{"d":1,"n":true,"t":"疯子 疯子"},{"d":1,"n":true,"t":"提线木偶 提线木偶"},{"d":1,"n":true,"t":"提线木偶"}],"noms":[{"d":1,"nom":7,"tgt":6,"v":[7,8,9,11,1,2,3,5,6]},{"d":1,"nom":4,"tgt":12,"v":[0,4]},{"d":1,"nom":2,"tgt":2,"v":[1]},{"d":2,"nom":4,"tgt":11,"v":[4]},{"d":2,"nom":12,"tgt":4,"v":[5,8,11,12,13,0,1,4]},{"d":3,"nom":12,"tgt":12,"v":[13,1]},{"d":3,"nom":0,"tgt":9,"v":[10,11,13,0]},{"d":3,"nom":9,"tgt":11,"v":[12,13,0,1,9]},{"d":4,"nom":5,"tgt":13,"v":[0,1,5,9,12,13]},{"d":4,"nom":1,"tgt":0,"v":[1,2,3,4,5,11,9]},{"d":4,"nom":0,"tgt":11,"v":[0,6,9]}],"bluffs":["cannibal","recluse","magician"],"startedAt":"2026-12-05T18:19:36.963757","bag":["monk","towncrier","ravenkeeper","chef","gossip","empath","grandmother","tealady","vortox","barber","poisoner","chambermaid","godfather","nodashii"],"draw":[],"seatmode":"random","snaps":{"1":[{"name":"玩家 1","char":"nodashii","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 2","char":"towncrier","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"evil","pid":null,"rem":[{"l":"提线木偶","s":""}]},{"name":"Kenny","char":"monk","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bb0qb7b5d","rem":[]},{"name":"玩家 4","char":"chef","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"2","s":""}]},{"name":"普然","char":"empath","traveller":false,"alive":true,"ghost":false,"poison":true,"drunk":false,"align":null,"pid":"p_mt1bbctf6890","rem":[{"l":"1","s":""}]},{"name":"玩家 6","char":"gossip","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"邓超","char":"poisoner","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mwi1n7gna26b","rem":[{"l":"5","s":""}]},{"name":"玩家 8","char":"grandmother","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3 僧侣","s":""}]},{"name":"玩家 9","char":"chambermaid","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"7,8 2","s":""}]},{"name":"玩家 10","char":"barber","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 11","char":"tealady","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 12","char":"vortox","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"good","pid":null,"rem":[{"l":"疯子","s":""}]},{"name":"George","char":"ravenkeeper","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"Liang","char":"godfather","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]}],"2":[{"name":"玩家 1","char":"nodashii","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 2","char":"towncrier","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"evil","pid":null,"rem":[{"l":"提线木偶","s":""}]},{"name":"Kenny","char":"monk","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bb0qb7b5d","rem":[{"l":"中毒","s":"nodashii"}]},{"name":"玩家 4","char":"chef","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"2","s":""}]},{"name":"普然","char":"empath","traveller":false,"alive":true,"ghost":false,"poison":true,"drunk":false,"align":null,"pid":"p_mt1bbctf6890","rem":[{"l":"1","s":""}]},{"name":"玩家 6","char":"gossip","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"我是造谣者","s":""}]},{"name":"邓超","char":"poisoner","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mwi1n7gna26b","rem":[{"l":"5","s":""}]},{"name":"玩家 8","char":"grandmother","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3 僧侣","s":""}]},{"name":"玩家 9","char":"chambermaid","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"7,8 2","s":""}]},{"name":"玩家 10","char":"barber","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 11","char":"tealady","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 12","char":"vortox","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"good","pid":null,"rem":[{"l":"疯子","s":""}]},{"name":"George","char":"ravenkeeper","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"中毒","s":"nodashii"}]},{"name":"Liang","char":"godfather","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]}],"3":[{"name":"玩家 1","char":"nodashii","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3","s":""}]},{"name":"玩家 2","char":"towncrier","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"evil","pid":null,"rem":[{"l":"提线木偶","s":""}]},{"name":"Kenny","char":"monk","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bb0qb7b5d","rem":[{"l":"中毒","s":"nodashii"},{"l":"13","s":""}]},{"name":"玩家 4","char":"chef","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"2","s":""},{"l":"死亡","s":"gossip"}]},{"name":"普然","char":"empath","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bbctf6890","rem":[{"l":"1","s":""},{"l":"1","s":""}]},{"name":"玩家 6","char":"gossip","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"我是造谣者","s":""}]},{"name":"邓超","char":"poisoner","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mwi1n7gna26b","rem":[{"l":"5","s":""}]},{"name":"玩家 8","char":"grandmother","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3 僧侣","s":""}]},{"name":"玩家 9","char":"chambermaid","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"7,8 2","s":""},{"l":"5，10 1","s":""}]},{"name":"玩家 10","char":"barber","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 11","char":"tealady","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 12","char":"vortox","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"good","pid":null,"rem":[{"l":"疯子","s":""},{"l":"3","s":""}]},{"name":"George","char":"ravenkeeper","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"中毒","s":"nodashii"}]},{"name":"Liang","char":"godfather","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]}],"4":[{"name":"玩家 1","char":"nodashii","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3","s":""}]},{"name":"玩家 2","char":"towncrier","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"evil","pid":null,"rem":[{"l":"提线木偶","s":""},{"l":"3，5，8有","s":""}]},{"name":"Kenny","char":"monk","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bb0qb7b5d","rem":[{"l":"中毒","s":"nodashii"},{"l":"13","s":""}]},{"name":"玩家 4","char":"chef","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"2","s":""},{"l":"死亡","s":"gossip"}]},{"name":"普然","char":"empath","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bbctf6890","rem":[{"l":"1","s":""},{"l":"1","s":""}]},{"name":"玩家 6","char":"gossip","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"我是造谣者","s":""},{"l":"1，13，14是邪恶","s":""}]},{"name":"邓超","char":"poisoner","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mwi1n7gna26b","rem":[{"l":"5","s":""}]},{"name":"玩家 8","char":"grandmother","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3 僧侣","s":""}]},{"name":"玩家 9","char":"chambermaid","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"7,8 2","s":""},{"l":"5，10 1","s":""}]},{"name":"玩家 10","char":"barber","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 11","char":"tealady","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 12","char":"vortox","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"good","pid":null,"rem":[{"l":"疯子","s":""},{"l":"3","s":""}]},{"name":"George","char":"ravenkeeper","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"中毒","s":"nodashii"}]},{"name":"Liang","char":"godfather","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]}],"5":[{"name":"玩家 1","char":"nodashii","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3","s":""},{"l":"9","s":""}]},{"name":"玩家 2","char":"towncrier","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"evil","pid":null,"rem":[{"l":"提线木偶","s":""},{"l":"3，5，8有","s":""},{"l":"5,13有","s":""}]},{"name":"Kenny","char":"monk","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bb0qb7b5d","rem":[{"l":"中毒","s":"nodashii"},{"l":"13","s":""}]},{"name":"玩家 4","char":"chef","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"2","s":""},{"l":"死亡","s":"gossip"}]},{"name":"普然","char":"empath","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bbctf6890","rem":[{"l":"1","s":""},{"l":"1","s":""}]},{"name":"玩家 6","char":"gossip","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"我是造谣者","s":""},{"l":"1，13，14是邪恶","s":""}]},{"name":"邓超","char":"poisoner","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mwi1n7gna26b","rem":[{"l":"5","s":""}]},{"name":"玩家 8","char":"grandmother","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3 僧侣","s":""}]},{"name":"玩家 9","char":"chambermaid","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"7,8 2","s":""},{"l":"5，10 1","s":""}]},{"name":"玩家 10","char":"barber","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 11","char":"tealady","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 12","char":"vortox","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"good","pid":null,"rem":[{"l":"疯子","s":""},{"l":"3","s":""},{"l":"9","s":""}]},{"name":"George","char":"ravenkeeper","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"中毒","s":"nodashii"}]},{"name":"Liang","char":"godfather","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]}],"6":[{"name":"玩家 1","char":"nodashii","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3","s":""},{"l":"9","s":""}]},{"name":"玩家 2","char":"towncrier","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"evil","pid":null,"rem":[{"l":"提线木偶","s":""},{"l":"3，5，8有","s":""},{"l":"5,13有","s":""}]},{"name":"Kenny","char":"monk","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bb0qb7b5d","rem":[{"l":"中毒","s":"nodashii"},{"l":"13","s":""}]},{"name":"玩家 4","char":"chef","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"2","s":""},{"l":"死亡","s":"gossip"}]},{"name":"普然","char":"empath","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bbctf6890","rem":[{"l":"1","s":""},{"l":"1","s":""}]},{"name":"玩家 6","char":"gossip","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"我是造谣者","s":""},{"l":"1，13，14是邪恶","s":""},{"l":"恶魔在1，14","s":""}]},{"name":"邓超","char":"poisoner","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mwi1n7gna26b","rem":[{"l":"5","s":""}]},{"name":"玩家 8","char":"grandmother","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3 僧侣","s":""}]},{"name":"玩家 9","char":"chambermaid","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"7,8 2","s":""},{"l":"5，10 1","s":""}]},{"name":"玩家 10","char":"barber","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 11","char":"tealady","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 12","char":"vortox","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"good","pid":null,"rem":[{"l":"疯子","s":""},{"l":"3","s":""},{"l":"9","s":""}]},{"name":"George","char":"ravenkeeper","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"中毒","s":"nodashii"}]},{"name":"Liang","char":"godfather","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]}],"7":[{"name":"玩家 1","char":"nodashii","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3","s":""},{"l":"9","s":""},{"l":"13","s":""},{"l":"6","s":""}]},{"name":"玩家 2","char":"towncrier","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"evil","pid":null,"rem":[{"l":"提线木偶","s":""},{"l":"3，5，8有","s":""},{"l":"5,13有","s":""},{"l":"1，10，13有","s":""},{"l":"6有","s":""}]},{"name":"Kenny","char":"monk","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bb0qb7b5d","rem":[{"l":"中毒","s":"nodashii"},{"l":"13","s":""}]},{"name":"玩家 4","char":"chef","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"2","s":""},{"l":"死亡","s":"gossip"}]},{"name":"普然","char":"empath","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bbctf6890","rem":[{"l":"1","s":""},{"l":"1","s":""}]},{"name":"玩家 6","char":"gossip","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"我是造谣者","s":""},{"l":"1，13，14是邪恶","s":""},{"l":"恶魔在1，14","s":""}]},{"name":"邓超","char":"poisoner","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":"p_mwi1n7gna26b","rem":[{"l":"5","s":""}]},{"name":"玩家 8","char":"grandmother","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3 僧侣","s":""}]},{"name":"玩家 9","char":"chambermaid","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"7,8 2","s":""},{"l":"5，10 1","s":""}]},{"name":"玩家 10","char":"barber","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 11","char":"tealady","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"死亡","s":"gossip"}]},{"name":"玩家 12","char":"vortox","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"good","pid":null,"rem":[{"l":"疯子","s":""},{"l":"3","s":""},{"l":"9","s":""},{"l":"13","s":""},{"l":"6","s":""}]},{"name":"George","char":"ravenkeeper","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"中毒","s":"nodashii"},{"l":"1女裁缝","s":""}]},{"name":"Liang","char":"godfather","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]}],"8":[{"name":"玩家 1","char":"nodashii","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3","s":""},{"l":"9","s":""},{"l":"13","s":""},{"l":"6","s":""}]},{"name":"玩家 2","char":"towncrier","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"evil","pid":null,"rem":[{"l":"提线木偶","s":""},{"l":"3，5，8有","s":""},{"l":"5,13有","s":""},{"l":"1，10，13有","s":""},{"l":"6有","s":""}]},{"name":"Kenny","char":"monk","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bb0qb7b5d","rem":[{"l":"中毒","s":"nodashii"},{"l":"13","s":""}]},{"name":"玩家 4","char":"chef","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"2","s":""},{"l":"死亡","s":"gossip"}]},{"name":"普然","char":"empath","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":"p_mt1bbctf6890","rem":[{"l":"1","s":""},{"l":"1","s":""}]},{"name":"玩家 6","char":"gossip","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"我是造谣者","s":""},{"l":"1，13，14是邪恶","s":""},{"l":"恶魔在1，14","s":""}]},{"name":"邓超","char":"poisoner","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":"p_mwi1n7gna26b","rem":[{"l":"5","s":""}]},{"name":"玩家 8","char":"grandmother","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"3 僧侣","s":""}]},{"name":"玩家 9","char":"chambermaid","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"7,8 2","s":""},{"l":"5，10 1","s":""}]},{"name":"玩家 10","char":"barber","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]},{"name":"玩家 11","char":"tealady","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"死亡","s":"gossip"}]},{"name":"玩家 12","char":"vortox","traveller":false,"alive":true,"ghost":false,"poison":false,"drunk":false,"align":"good","pid":null,"rem":[{"l":"疯子","s":""},{"l":"3","s":""},{"l":"9","s":""},{"l":"13","s":""},{"l":"6","s":""}]},{"name":"George","char":"ravenkeeper","traveller":false,"alive":false,"ghost":true,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[{"l":"中毒","s":"nodashii"},{"l":"1女裁缝","s":""}]},{"name":"Liang","char":"godfather","traveller":false,"alive":false,"ghost":false,"poison":false,"drunk":false,"align":null,"pid":null,"rem":[]}]}}}
+{
+    "days": 5,
+    "edition": "ramsay",
+    "ended": "2026-12-05T20:02:59.300664",
+    "id": "1796472179300664",
+    "league": "league_3",
+    "mvpNote": "",
+    "mvpSeat": 5,
+    "name": "蓝谢街区",
+    "nameEn": "Ramsay Street",
+    "seats": 14,
+    "started": "2026-12-05T18:19:36.963757",
+    "state": {
+        "bag": [
+            "monk",
+            "towncrier",
+            "ravenkeeper",
+            "chef",
+            "gossip",
+            "empath",
+            "grandmother",
+            "tealady",
+            "vortox",
+            "barber",
+            "poisoner",
+            "chambermaid",
+            "godfather",
+            "nodashii"
+        ],
+        "bluffs": [
+            "cannibal",
+            "recluse",
+            "magician"
+        ],
+        "custom": [
+            "你选过谁？",
+            "选择1名玩家",
+            "选择2名玩家",
+            "pick your host",
+            "你不是",
+            "外来者",
+            "你的宿敌有提名",
+            "恶魔",
+            "爪牙",
+            "镇民",
+            "死亡玩家里有1邪恶",
+            "in play"
+        ],
+        "dayCount": 5,
+        "draw": [],
+        "edition": "ramsay",
+        "history": [
+            {
+                "d": 5,
+                "n": true,
+                "t": "🏁 游戏结束 · 善良阵营胜利"
+            },
+            {
+                "d": 4,
+                "n": false,
+                "t": "⚖️ 玩家 1 · 诺-达鲺 被处决"
+            },
+            {
+                "d": 4,
+                "n": false,
+                "t": "🗳️ 玩家1 提名 玩家12\n投票（3 票 / 需 2）：1、7、10\n→ 玩家12 不会被处决"
+            },
+            {
+                "d": 4,
+                "n": false,
+                "t": "🗳️ 玩家2 提名 玩家1\n投票（7 票 / 需 2）：2、3、4、5、6、10、12\n→ 玩家1 即将被处决"
+            },
+            {
+                "d": 4,
+                "n": false,
+                "t": "💀 玩家 6 · 造谣者 死亡"
+            },
+            {
+                "d": 4,
+                "n": true,
+                "t": "疯子 疯子 选择 6号玩家"
+            },
+            {
+                "d": 4,
+                "n": true,
+                "t": "⚖️ Liang · 教父 被处决"
+            },
+            {
+                "d": 4,
+                "n": true,
+                "t": "🗳️ 玩家6 提名 玩家14\n投票（6 票 / 需 3）：1、2、6、10、13、14\n→ 玩家14 即将被处决"
+            },
+            {
+                "d": 4,
+                "n": true,
+                "t": "💀 玩家 11 · 茶艺师 死亡"
+            },
+            {
+                "d": 4,
+                "n": true,
+                "t": "💀 Joshua · 守鸦人 死亡"
+            },
+            {
+                "d": 4,
+                "n": true,
+                "t": "女裁缝 女裁缝"
+            },
+            {
+                "d": 4,
+                "n": true,
+                "t": "疯子 疯子 选择 13号玩家"
+            },
+            {
+                "d": 3,
+                "n": false,
+                "t": "🗳️ 玩家10 提名 玩家12\n投票（5 票 / 需 4）：1、2、10、13、14\n→ 玩家12 即将被处决"
+            },
+            {
+                "d": 3,
+                "n": false,
+                "t": "🗳️ 玩家1 提名 玩家10\n投票（4 票 / 需 4）：1、11、12、14\n→ 玩家10 即将被处决"
+            },
+            {
+                "d": 3,
+                "n": false,
+                "t": "🗳️ 玩家13 提名 玩家13\n投票（2 票 / 需 4）：2、14\n→ 玩家13 不会被处决"
+            },
+            {
+                "d": 3,
+                "n": true,
+                "t": "💀 玩家 9 · 侍女 死亡"
+            },
+            {
+                "d": 3,
+                "n": true,
+                "t": "疯子 疯子 选择 9号玩家"
+            },
+            {
+                "d": 2,
+                "n": false,
+                "t": "⚖️ 普然 · 共情者 被处决"
+            },
+            {
+                "d": 2,
+                "n": false,
+                "t": "🗳️ 玩家13 提名 玩家5\n投票（8 票 / 需 5）：1、2、5、6、9、12、13、14\n→ 玩家5 即将被处决"
+            },
+            {
+                "d": 2,
+                "n": false,
+                "t": "🗳️ 玩家5 提名 玩家12\n投票（1 票 / 需 5）：5\n→ 玩家12 不会被处决"
+            },
+            {
+                "d": 2,
+                "n": true,
+                "t": "🧪 普然 · 共情者 解除中毒"
+            },
+            {
+                "d": 2,
+                "n": true,
+                "t": "💀 玩家 4 · 厨师 死亡"
+            },
+            {
+                "d": 2,
+                "n": true,
+                "t": "💀 玩家 8 · 祖母 死亡"
+            },
+            {
+                "d": 2,
+                "n": true,
+                "t": "💀 Kenny · 僧侣 死亡"
+            },
+            {
+                "d": 2,
+                "n": true,
+                "t": "疯子 疯子 选择 3号玩家"
+            },
+            {
+                "d": 1,
+                "n": false,
+                "t": "⚖️ 邓超 · 投毒者 被处决"
+            },
+            {
+                "d": 1,
+                "n": false,
+                "t": "🗳️ 玩家3 提名 玩家3\n投票（1 票 / 需 7）：2\n→ 玩家3 不会被处决"
+            },
+            {
+                "d": 1,
+                "n": false,
+                "t": "🗳️ 玩家5 提名 玩家13\n投票（2 票 / 需 7）：1、5\n→ 玩家13 不会被处决"
+            },
+            {
+                "d": 1,
+                "n": false,
+                "t": "🗳️ 玩家8 提名 玩家7\n投票（9 票 / 需 7）：2、3、4、6、7、8、9、10、12\n→ 玩家7 即将被处决"
+            },
+            {
+                "d": 1,
+                "n": false,
+                "t": "这些角色不在场, 食人族, 陌客, 魔术师."
+            },
+            {
+                "d": 1,
+                "n": true,
+                "t": "僧侣 僧侣"
+            },
+            {
+                "d": 1,
+                "n": true,
+                "t": "理发师 理发师 疯子 疯子 在场"
+            },
+            {
+                "d": 1,
+                "n": true,
+                "t": "🧪 普然 · 共情者 中毒"
+            },
+            {
+                "d": 1,
+                "n": true,
+                "t": "提线木偶 提线木偶"
+            },
+            {
+                "d": 1,
+                "n": true,
+                "t": "这些角色不在场, 食人族, 陌客, 魔术师."
+            },
+            {
+                "d": 1,
+                "n": true,
+                "t": "这些角色不在场, 女裁缝, 调查员, 陌客."
+            },
+            {
+                "d": 1,
+                "n": true,
+                "t": "疯子 疯子"
+            },
+            {
+                "d": 1,
+                "n": true,
+                "t": "提线木偶 提线木偶"
+            },
+            {
+                "d": 1,
+                "n": true,
+                "t": "提线木偶"
+            }
+        ],
+        "isNight": true,
+        "lang": "zh",
+        "noms": [
+            {
+                "d": 1,
+                "nom": 7,
+                "tgt": 6,
+                "v": [
+                    7,
+                    8,
+                    9,
+                    11,
+                    1,
+                    2,
+                    3,
+                    5,
+                    6
+                ]
+            },
+            {
+                "d": 1,
+                "nom": 4,
+                "tgt": 12,
+                "v": [
+                    0,
+                    4
+                ]
+            },
+            {
+                "d": 1,
+                "nom": 2,
+                "tgt": 2,
+                "v": [
+                    1
+                ]
+            },
+            {
+                "d": 2,
+                "nom": 4,
+                "tgt": 11,
+                "v": [
+                    4
+                ]
+            },
+            {
+                "d": 2,
+                "nom": 12,
+                "tgt": 4,
+                "v": [
+                    5,
+                    8,
+                    11,
+                    12,
+                    13,
+                    0,
+                    1,
+                    4
+                ]
+            },
+            {
+                "d": 3,
+                "nom": 12,
+                "tgt": 12,
+                "v": [
+                    13,
+                    1
+                ]
+            },
+            {
+                "d": 3,
+                "nom": 0,
+                "tgt": 9,
+                "v": [
+                    10,
+                    11,
+                    13,
+                    0
+                ]
+            },
+            {
+                "d": 3,
+                "nom": 9,
+                "tgt": 11,
+                "v": [
+                    12,
+                    13,
+                    0,
+                    1,
+                    9
+                ]
+            },
+            {
+                "d": 4,
+                "nom": 5,
+                "tgt": 13,
+                "v": [
+                    0,
+                    1,
+                    5,
+                    9,
+                    12,
+                    13
+                ]
+            },
+            {
+                "d": 4,
+                "nom": 1,
+                "tgt": 0,
+                "v": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    11,
+                    9
+                ]
+            },
+            {
+                "d": 4,
+                "nom": 0,
+                "tgt": 11,
+                "v": [
+                    0,
+                    6,
+                    9
+                ]
+            }
+        ],
+        "players": [
+            {
+                "align": null,
+                "alive": false,
+                "char": "nodashii",
+                "drunk": false,
+                "ghost": false,
+                "name": "Tao",
+                "pid": "p_mxbaeywxeb24",
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "3",
+                        "s": ""
+                    },
+                    {
+                        "l": "9",
+                        "s": ""
+                    },
+                    {
+                        "l": "13",
+                        "s": ""
+                    },
+                    {
+                        "l": "6",
+                        "s": ""
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": "evil",
+                "alive": true,
+                "char": "towncrier",
+                "drunk": false,
+                "ghost": false,
+                "name": "Leon",
+                "pid": "p_mumhq6ek627c",
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "提线木偶",
+                        "s": ""
+                    },
+                    {
+                        "l": "3，5，8有",
+                        "s": ""
+                    },
+                    {
+                        "l": "5,13有",
+                        "s": ""
+                    },
+                    {
+                        "l": "1，10，13有",
+                        "s": ""
+                    },
+                    {
+                        "l": "6有",
+                        "s": ""
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": false,
+                "char": "monk",
+                "drunk": false,
+                "ghost": true,
+                "name": "Kenny",
+                "pid": "p_mt1bb0qb7b5d",
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "中毒",
+                        "s": "nodashii"
+                    },
+                    {
+                        "l": "13",
+                        "s": ""
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": false,
+                "char": "chef",
+                "drunk": false,
+                "ghost": true,
+                "name": "玩家 4",
+                "pid": null,
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "2",
+                        "s": ""
+                    },
+                    {
+                        "l": "死亡",
+                        "s": "gossip"
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": false,
+                "char": "empath",
+                "drunk": false,
+                "ghost": true,
+                "name": "普然",
+                "pid": "p_mt1bbctf6890",
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "1",
+                        "s": ""
+                    },
+                    {
+                        "l": "1",
+                        "s": ""
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": false,
+                "char": "gossip",
+                "drunk": false,
+                "ghost": true,
+                "name": "Ladon",
+                "pid": "p_mx1gaqhb7132",
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "我是造谣者",
+                        "s": ""
+                    },
+                    {
+                        "l": "1，13，14是邪恶",
+                        "s": ""
+                    },
+                    {
+                        "l": "恶魔在1，14",
+                        "s": ""
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": false,
+                "char": "poisoner",
+                "drunk": false,
+                "ghost": true,
+                "name": "邓超",
+                "pid": "p_mwi1n7gna26b",
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "5",
+                        "s": ""
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": false,
+                "char": "win",
+                "drunk": false,
+                "ghost": false,
+                "name": "p_mxbaas1e7303",
+                "pid": null,
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "3 僧侣",
+                        "s": ""
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": false,
+                "char": "chambermaid",
+                "drunk": false,
+                "ghost": false,
+                "name": "Kok",
+                "pid": "p_mxbablgqb406",
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "7,8 2",
+                        "s": ""
+                    },
+                    {
+                        "l": "5，10 1",
+                        "s": ""
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": true,
+                "char": "barber",
+                "drunk": false,
+                "ghost": false,
+                "name": "Kenny2",
+                "pid": "p_mxbabu6o5473",
+                "poison": false,
+                "rem": [],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": false,
+                "char": "tealady",
+                "drunk": false,
+                "ghost": false,
+                "name": "Joey",
+                "pid": "p_mt1bckfr6a88",
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "死亡",
+                        "s": "gossip"
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": "good",
+                "alive": true,
+                "char": "vortox",
+                "drunk": false,
+                "ghost": false,
+                "name": "Yang",
+                "pid": "p_mxbacfl944b0",
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "疯子",
+                        "s": ""
+                    },
+                    {
+                        "l": "3",
+                        "s": ""
+                    },
+                    {
+                        "l": "9",
+                        "s": ""
+                    },
+                    {
+                        "l": "13",
+                        "s": ""
+                    },
+                    {
+                        "l": "6",
+                        "s": ""
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": false,
+                "char": "ravenkeeper",
+                "drunk": false,
+                "ghost": true,
+                "name": "Joshua",
+                "pid": "p_mxbab5x14b87",
+                "poison": false,
+                "rem": [
+                    {
+                        "l": "中毒",
+                        "s": "nodashii"
+                    },
+                    {
+                        "l": "1女裁缝",
+                        "s": ""
+                    }
+                ],
+                "traveller": false
+            },
+            {
+                "align": null,
+                "alive": false,
+                "char": "godfather",
+                "drunk": false,
+                "ghost": false,
+                "name": "Liang",
+                "pid": "p_mxbab0qq3f75",
+                "poison": false,
+                "rem": [],
+                "traveller": false
+            }
+        ],
+        "seatmode": "random",
+        "snaps": {
+            "1": [
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "nodashii",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Tao",
+                    "pid": "p_mxbaeywxeb24",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": "evil",
+                    "alive": true,
+                    "char": "towncrier",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Leon",
+                    "pid": "p_mumhq6ek627c",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "提线木偶",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "monk",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny",
+                    "pid": "p_mt1bb0qb7b5d",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "chef",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "玩家 4",
+                    "pid": null,
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "2",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "empath",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "普然",
+                    "pid": "p_mt1bbctf6890",
+                    "poison": true,
+                    "rem": [
+                        {
+                            "l": "1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "gossip",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Ladon",
+                    "pid": "p_mx1gaqhb7132",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "poisoner",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "邓超",
+                    "pid": "p_mwi1n7gna26b",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "5",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "grandmother",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Win",
+                    "pid": "p_mxbaas1e7303",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3 僧侣",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "chambermaid",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kok",
+                    "pid": "p_mxbablgqb406",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "7,8 2",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "barber",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny2",
+                    "pid": "p_mxbabu6o5473",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "tealady",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joey",
+                    "pid": "p_mt1bckfr6a88",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": "good",
+                    "alive": true,
+                    "char": "vortox",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Yang",
+                    "pid": "p_mxbacfl944b0",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "疯子",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "ravenkeeper",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joshua",
+                    "pid": "p_mxbab5x14b87",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "godfather",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Liang",
+                    "pid": "p_mxbab0qq3f75",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                }
+            ],
+            "2": [
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "nodashii",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Tao",
+                    "pid": "p_mxbaeywxeb24",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": "evil",
+                    "alive": true,
+                    "char": "towncrier",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Leon",
+                    "pid": "p_mumhq6ek627c",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "提线木偶",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "monk",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny",
+                    "pid": "p_mt1bb0qb7b5d",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "chef",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "玩家 4",
+                    "pid": null,
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "2",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "empath",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "普然",
+                    "pid": "p_mt1bbctf6890",
+                    "poison": true,
+                    "rem": [
+                        {
+                            "l": "1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "gossip",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Ladon",
+                    "pid": "p_mx1gaqhb7132",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "我是造谣者",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "poisoner",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "邓超",
+                    "pid": "p_mwi1n7gna26b",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "5",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "grandmother",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Win",
+                    "pid": "p_mxbaas1e7303",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3 僧侣",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "chambermaid",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kok",
+                    "pid": "p_mxbablgqb406",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "7,8 2",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "barber",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny2",
+                    "pid": "p_mxbabu6o5473",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "tealady",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joey",
+                    "pid": "p_mt1bckfr6a88",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": "good",
+                    "alive": true,
+                    "char": "vortox",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Yang",
+                    "pid": "p_mxbacfl944b0",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "疯子",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "ravenkeeper",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joshua",
+                    "pid": "p_mxbab5x14b87",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "godfather",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Liang",
+                    "pid": "p_mxbab0qq3f75",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                }
+            ],
+            "3": [
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "nodashii",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Tao",
+                    "pid": "p_mxbaeywxeb24",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": "evil",
+                    "alive": true,
+                    "char": "towncrier",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Leon",
+                    "pid": "p_mumhq6ek627c",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "提线木偶",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "monk",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny",
+                    "pid": "p_mt1bb0qb7b5d",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        },
+                        {
+                            "l": "13",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "chef",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "玩家 4",
+                    "pid": null,
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "2",
+                            "s": ""
+                        },
+                        {
+                            "l": "死亡",
+                            "s": "gossip"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "empath",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "普然",
+                    "pid": "p_mt1bbctf6890",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "1",
+                            "s": ""
+                        },
+                        {
+                            "l": "1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "gossip",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Ladon",
+                    "pid": "p_mx1gaqhb7132",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "我是造谣者",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "poisoner",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "邓超",
+                    "pid": "p_mwi1n7gna26b",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "5",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "grandmother",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Win",
+                    "pid": "p_mxbaas1e7303",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3 僧侣",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "chambermaid",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kok",
+                    "pid": "p_mxbablgqb406",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "7,8 2",
+                            "s": ""
+                        },
+                        {
+                            "l": "5，10 1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "barber",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny2",
+                    "pid": "p_mxbabu6o5473",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "tealady",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joey",
+                    "pid": "p_mt1bckfr6a88",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": "good",
+                    "alive": true,
+                    "char": "vortox",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Yang",
+                    "pid": "p_mxbacfl944b0",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "疯子",
+                            "s": ""
+                        },
+                        {
+                            "l": "3",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "ravenkeeper",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joshua",
+                    "pid": "p_mxbab5x14b87",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "godfather",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Liang",
+                    "pid": "p_mxbab0qq3f75",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                }
+            ],
+            "4": [
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "nodashii",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Tao",
+                    "pid": "p_mxbaeywxeb24",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": "evil",
+                    "alive": true,
+                    "char": "towncrier",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Leon",
+                    "pid": "p_mumhq6ek627c",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "提线木偶",
+                            "s": ""
+                        },
+                        {
+                            "l": "3，5，8有",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "monk",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny",
+                    "pid": "p_mt1bb0qb7b5d",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        },
+                        {
+                            "l": "13",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "chef",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "玩家 4",
+                    "pid": null,
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "2",
+                            "s": ""
+                        },
+                        {
+                            "l": "死亡",
+                            "s": "gossip"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "empath",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "普然",
+                    "pid": "p_mt1bbctf6890",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "1",
+                            "s": ""
+                        },
+                        {
+                            "l": "1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "gossip",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Ladon",
+                    "pid": "p_mx1gaqhb7132",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "我是造谣者",
+                            "s": ""
+                        },
+                        {
+                            "l": "1，13，14是邪恶",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "poisoner",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "邓超",
+                    "pid": "p_mwi1n7gna26b",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "5",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "grandmother",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Win",
+                    "pid": "p_mxbaas1e7303",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3 僧侣",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "chambermaid",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kok",
+                    "pid": "p_mxbablgqb406",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "7,8 2",
+                            "s": ""
+                        },
+                        {
+                            "l": "5，10 1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "barber",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny2",
+                    "pid": "p_mxbabu6o5473",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "tealady",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joey",
+                    "pid": "p_mt1bckfr6a88",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": "good",
+                    "alive": true,
+                    "char": "vortox",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Yang",
+                    "pid": "p_mxbacfl944b0",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "疯子",
+                            "s": ""
+                        },
+                        {
+                            "l": "3",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "ravenkeeper",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joshua",
+                    "pid": "p_mxbab5x14b87",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "godfather",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Liang",
+                    "pid": "p_mxbab0qq3f75",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                }
+            ],
+            "5": [
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "nodashii",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Tao",
+                    "pid": "p_mxbaeywxeb24",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3",
+                            "s": ""
+                        },
+                        {
+                            "l": "9",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": "evil",
+                    "alive": true,
+                    "char": "towncrier",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Leon",
+                    "pid": "p_mumhq6ek627c",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "提线木偶",
+                            "s": ""
+                        },
+                        {
+                            "l": "3，5，8有",
+                            "s": ""
+                        },
+                        {
+                            "l": "5,13有",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "monk",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny",
+                    "pid": "p_mt1bb0qb7b5d",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        },
+                        {
+                            "l": "13",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "chef",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "玩家 4",
+                    "pid": null,
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "2",
+                            "s": ""
+                        },
+                        {
+                            "l": "死亡",
+                            "s": "gossip"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "empath",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "普然",
+                    "pid": "p_mt1bbctf6890",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "1",
+                            "s": ""
+                        },
+                        {
+                            "l": "1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "gossip",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Ladon",
+                    "pid": "p_mx1gaqhb7132",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "我是造谣者",
+                            "s": ""
+                        },
+                        {
+                            "l": "1，13，14是邪恶",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "poisoner",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "邓超",
+                    "pid": "p_mwi1n7gna26b",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "5",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "grandmother",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Win",
+                    "pid": "p_mxbaas1e7303",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3 僧侣",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "chambermaid",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kok",
+                    "pid": "p_mxbablgqb406",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "7,8 2",
+                            "s": ""
+                        },
+                        {
+                            "l": "5，10 1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "barber",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny2",
+                    "pid": "p_mxbabu6o5473",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "tealady",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joey",
+                    "pid": "p_mt1bckfr6a88",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": "good",
+                    "alive": true,
+                    "char": "vortox",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Yang",
+                    "pid": "p_mxbacfl944b0",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "疯子",
+                            "s": ""
+                        },
+                        {
+                            "l": "3",
+                            "s": ""
+                        },
+                        {
+                            "l": "9",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "ravenkeeper",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joshua",
+                    "pid": "p_mxbab5x14b87",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "godfather",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Liang",
+                    "pid": "p_mxbab0qq3f75",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                }
+            ],
+            "6": [
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "nodashii",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Tao",
+                    "pid": "p_mxbaeywxeb24",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3",
+                            "s": ""
+                        },
+                        {
+                            "l": "9",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": "evil",
+                    "alive": true,
+                    "char": "towncrier",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Leon",
+                    "pid": "p_mumhq6ek627c",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "提线木偶",
+                            "s": ""
+                        },
+                        {
+                            "l": "3，5，8有",
+                            "s": ""
+                        },
+                        {
+                            "l": "5,13有",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "monk",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny",
+                    "pid": "p_mt1bb0qb7b5d",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        },
+                        {
+                            "l": "13",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "chef",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "玩家 4",
+                    "pid": null,
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "2",
+                            "s": ""
+                        },
+                        {
+                            "l": "死亡",
+                            "s": "gossip"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "empath",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "普然",
+                    "pid": "p_mt1bbctf6890",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "1",
+                            "s": ""
+                        },
+                        {
+                            "l": "1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "gossip",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Ladon",
+                    "pid": "p_mx1gaqhb7132",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "我是造谣者",
+                            "s": ""
+                        },
+                        {
+                            "l": "1，13，14是邪恶",
+                            "s": ""
+                        },
+                        {
+                            "l": "恶魔在1，14",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "poisoner",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "邓超",
+                    "pid": "p_mwi1n7gna26b",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "5",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "grandmother",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Win",
+                    "pid": "p_mxbaas1e7303",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3 僧侣",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "chambermaid",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kok",
+                    "pid": "p_mxbablgqb406",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "7,8 2",
+                            "s": ""
+                        },
+                        {
+                            "l": "5，10 1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "barber",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny2",
+                    "pid": "p_mxbabu6o5473",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "tealady",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joey",
+                    "pid": "p_mt1bckfr6a88",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": "good",
+                    "alive": true,
+                    "char": "vortox",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Yang",
+                    "pid": "p_mxbacfl944b0",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "疯子",
+                            "s": ""
+                        },
+                        {
+                            "l": "3",
+                            "s": ""
+                        },
+                        {
+                            "l": "9",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "ravenkeeper",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joshua",
+                    "pid": "p_mxbab5x14b87",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "godfather",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Liang",
+                    "pid": "p_mxbab0qq3f75",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                }
+            ],
+            "7": [
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "nodashii",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Tao",
+                    "pid": "p_mxbaeywxeb24",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3",
+                            "s": ""
+                        },
+                        {
+                            "l": "9",
+                            "s": ""
+                        },
+                        {
+                            "l": "13",
+                            "s": ""
+                        },
+                        {
+                            "l": "6",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": "evil",
+                    "alive": true,
+                    "char": "towncrier",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Leon",
+                    "pid": "p_mumhq6ek627c",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "提线木偶",
+                            "s": ""
+                        },
+                        {
+                            "l": "3，5，8有",
+                            "s": ""
+                        },
+                        {
+                            "l": "5,13有",
+                            "s": ""
+                        },
+                        {
+                            "l": "1，10，13有",
+                            "s": ""
+                        },
+                        {
+                            "l": "6有",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "monk",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny",
+                    "pid": "p_mt1bb0qb7b5d",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        },
+                        {
+                            "l": "13",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "chef",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "玩家 4",
+                    "pid": null,
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "2",
+                            "s": ""
+                        },
+                        {
+                            "l": "死亡",
+                            "s": "gossip"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "empath",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "普然",
+                    "pid": "p_mt1bbctf6890",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "1",
+                            "s": ""
+                        },
+                        {
+                            "l": "1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "gossip",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Ladon",
+                    "pid": "p_mx1gaqhb7132",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "我是造谣者",
+                            "s": ""
+                        },
+                        {
+                            "l": "1，13，14是邪恶",
+                            "s": ""
+                        },
+                        {
+                            "l": "恶魔在1，14",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "poisoner",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "邓超",
+                    "pid": "p_mwi1n7gna26b",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "5",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "grandmother",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Win",
+                    "pid": "p_mxbaas1e7303",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3 僧侣",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "chambermaid",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kok",
+                    "pid": "p_mxbablgqb406",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "7,8 2",
+                            "s": ""
+                        },
+                        {
+                            "l": "5，10 1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "barber",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny2",
+                    "pid": "p_mxbabu6o5473",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "tealady",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joey",
+                    "pid": "p_mt1bckfr6a88",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "死亡",
+                            "s": "gossip"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": "good",
+                    "alive": true,
+                    "char": "vortox",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Yang",
+                    "pid": "p_mxbacfl944b0",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "疯子",
+                            "s": ""
+                        },
+                        {
+                            "l": "3",
+                            "s": ""
+                        },
+                        {
+                            "l": "9",
+                            "s": ""
+                        },
+                        {
+                            "l": "13",
+                            "s": ""
+                        },
+                        {
+                            "l": "6",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "ravenkeeper",
+                    "drunk": false,
+                    "ghost": true,
+                    "name": "Joshua",
+                    "pid": "p_mxbab5x14b87",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        },
+                        {
+                            "l": "1女裁缝",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "godfather",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Liang",
+                    "pid": "p_mxbab0qq3f75",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                }
+            ],
+            "8": [
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "nodashii",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Tao",
+                    "pid": "p_mxbaeywxeb24",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3",
+                            "s": ""
+                        },
+                        {
+                            "l": "9",
+                            "s": ""
+                        },
+                        {
+                            "l": "13",
+                            "s": ""
+                        },
+                        {
+                            "l": "6",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": "evil",
+                    "alive": true,
+                    "char": "towncrier",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Leon",
+                    "pid": "p_mumhq6ek627c",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "提线木偶",
+                            "s": ""
+                        },
+                        {
+                            "l": "3，5，8有",
+                            "s": ""
+                        },
+                        {
+                            "l": "5,13有",
+                            "s": ""
+                        },
+                        {
+                            "l": "1，10，13有",
+                            "s": ""
+                        },
+                        {
+                            "l": "6有",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "monk",
+                    "drunk": false,
+                    "ghost": true,
+                    "name": "Kenny",
+                    "pid": "p_mt1bb0qb7b5d",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        },
+                        {
+                            "l": "13",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "chef",
+                    "drunk": false,
+                    "ghost": true,
+                    "name": "玩家 4",
+                    "pid": null,
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "2",
+                            "s": ""
+                        },
+                        {
+                            "l": "死亡",
+                            "s": "gossip"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "empath",
+                    "drunk": false,
+                    "ghost": true,
+                    "name": "普然",
+                    "pid": "p_mt1bbctf6890",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "1",
+                            "s": ""
+                        },
+                        {
+                            "l": "1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "gossip",
+                    "drunk": false,
+                    "ghost": true,
+                    "name": "Ladon",
+                    "pid": "p_mx1gaqhb7132",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "我是造谣者",
+                            "s": ""
+                        },
+                        {
+                            "l": "1，13，14是邪恶",
+                            "s": ""
+                        },
+                        {
+                            "l": "恶魔在1，14",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "poisoner",
+                    "drunk": false,
+                    "ghost": true,
+                    "name": "邓超",
+                    "pid": "p_mwi1n7gna26b",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "5",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "grandmother",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Win",
+                    "pid": "p_mxbaas1e7303",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "3 僧侣",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "chambermaid",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kok",
+                    "pid": "p_mxbablgqb406",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "7,8 2",
+                            "s": ""
+                        },
+                        {
+                            "l": "5，10 1",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": true,
+                    "char": "barber",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Kenny2",
+                    "pid": "p_mxbabu6o5473",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "tealady",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Joey",
+                    "pid": "p_mt1bckfr6a88",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "死亡",
+                            "s": "gossip"
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": "good",
+                    "alive": true,
+                    "char": "vortox",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Yang",
+                    "pid": "p_mxbacfl944b0",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "疯子",
+                            "s": ""
+                        },
+                        {
+                            "l": "3",
+                            "s": ""
+                        },
+                        {
+                            "l": "9",
+                            "s": ""
+                        },
+                        {
+                            "l": "13",
+                            "s": ""
+                        },
+                        {
+                            "l": "6",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "ravenkeeper",
+                    "drunk": false,
+                    "ghost": true,
+                    "name": "Joshua",
+                    "pid": "p_mxbab5x14b87",
+                    "poison": false,
+                    "rem": [
+                        {
+                            "l": "中毒",
+                            "s": "nodashii"
+                        },
+                        {
+                            "l": "1女裁缝",
+                            "s": ""
+                        }
+                    ],
+                    "traveller": false
+                },
+                {
+                    "align": null,
+                    "alive": false,
+                    "char": "godfather",
+                    "drunk": false,
+                    "ghost": false,
+                    "name": "Liang",
+                    "pid": "p_mxbab0qq3f75",
+                    "poison": false,
+                    "rem": [],
+                    "traveller": false
+                }
+            ]
+        },
+        "started": false,
+        "startedAt": "2026-12-05T18:19:36.963757"
+    },
+    "title": "",
+    "winner": "good"
+}
