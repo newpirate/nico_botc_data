@@ -556,6 +556,66 @@
   ],
   "games": [
     {
+      "id": "1798378131142444",
+      "league": "league_3",
+      "ended": "2026-12-27T21:28:51.142444",
+      "title": "",
+      "winner": "evil",
+      "mvp": null,
+      "seats": [
+        {
+          "p": "p_mtfcagbd7756",
+          "side": "good",
+          "i": 0
+        },
+        {
+          "p": "p_mxlitql71554",
+          "side": "evil",
+          "i": 1
+        },
+        {
+          "p": "p_mt1b8ufjd3b9",
+          "side": "good",
+          "i": 2
+        },
+        {
+          "p": "p_mt4hkx8l4808",
+          "side": "good",
+          "i": 3
+        },
+        {
+          "p": "p_mtfcbqzd82ea",
+          "side": "good",
+          "i": 4
+        },
+        {
+          "p": "p_mt1b83hve3e0",
+          "side": "good",
+          "i": 5
+        },
+        {
+          "p": "p_mt1baikn95bd",
+          "side": "good",
+          "i": 6
+        },
+        {
+          "p": "p_mv3xc3azad33",
+          "side": "good",
+          "i": 7
+        },
+        {
+          "p": "p_mt1bbctf6890",
+          "side": "evil",
+          "i": 8
+        },
+        {
+          "p": "p_mt1bb5jpc49e",
+          "side": "evil",
+          "i": 9
+        }
+      ]
+    },
+    {
       "id": "1798292191502933",
       "league": "league_3",
       "ended": "2026-12-26T21:36:31.502933",
