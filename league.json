@@ -616,6 +616,71 @@
       ]
     },
     {
+      "id": "1798369536111055",
+      "league": "league_3",
+      "ended": "2026-12-27T19:05:36.111055",
+      "title": "",
+      "winner": "good",
+      "mvp": null,
+      "seats": [
+        {
+          "p": "p_mt1bb5jpc49e",
+          "side": "good",
+          "i": 0
+        },
+        {
+          "p": "p_mt1b83hve3e0",
+          "side": "good",
+          "i": 1
+        },
+        {
+          "p": "p_mt1baikn95bd",
+          "side": "good",
+          "i": 2
+        },
+        {
+          "p": "p_mtfcbqzd82ea",
+          "side": "good",
+          "i": 3
+        },
+        {
+          "p": "p_mv3xc3azad33",
+          "side": "evil",
+          "i": 4
+        },
+        {
+          "p": "p_mt1bbctf6890",
+          "side": "good",
+          "i": 5
+        },
+        {
+          "p": "p_mxlitql71554",
+          "side": "evil",
+          "i": 6
+        },
+        {
+          "p": "p_mt1b8ufjd3b9",
+          "side": "good",
+          "i": 7
+        },
+        {
+          "p": "p_my5nulsvb680",
+          "side": "good",
+          "i": 8
+        },
+        {
+          "p": "p_mtfcagbd7756",
+          "side": "evil",
+          "i": 9
+        },
+        {
+          "p": "p_mt4hkx8l4808",
+          "side": "good",
+          "i": 10
+        }
+      ]
+    },
+    {
       "id": "1798292191502933",
       "league": "league_3",
       "ended": "2026-12-26T21:36:31.502933",
